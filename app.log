@@ -1,0 +1,75 @@
+2026-03-30 12:25:48 [main] INFO  org.example.ChatServer - Запуск сервера...
+2026-03-30 12:25:48 [main] INFO  org.example.ChatServer - Сервер слушает порт 8189
+2026-03-30 12:26:07 [AWT-EventQueue-0] INFO  org.example.ClientWindow - Инициализация окна клиента...
+2026-03-30 12:26:07 [AWT-EventQueue-0] DEBUG org.example.ClientWindow - Окно создано: 700x500
+2026-03-30 12:26:07 [AWT-EventQueue-0] DEBUG org.example.TCPConnection - Создано TCP-соединение: /127.0.0.1:8189
+2026-03-30 12:26:07 [main] DEBUG org.example.TCPConnection - Создано TCP-соединение: /127.0.0.1:60023
+2026-03-30 12:26:07 [main] DEBUG org.example.ChatServer - Новое соединение установлено
+2026-03-30 12:26:07 [AWT-EventQueue-0] INFO  org.example.ClientWindow - Подключение к серверу 127.0.0.1:8189
+2026-03-30 12:26:07 [Thread-0] INFO  org.example.ClientWindow - Соединение с сервером готово
+2026-03-30 12:26:07 [Thread-0] INFO  org.example.ChatServer - Подключился клиент: TCPConnection: /127.0.0.1: 60023
+2026-03-30 12:26:07 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: Client connected: TCPConnection: /127.0.0.1: 60023
+2026-03-30 12:26:21 [AWT-EventQueue-0] INFO  org.example.ClientWindow - Инициализация окна клиента...
+2026-03-30 12:26:21 [AWT-EventQueue-0] DEBUG org.example.ClientWindow - Окно создано: 700x500
+2026-03-30 12:26:21 [main] DEBUG org.example.TCPConnection - Создано TCP-соединение: /127.0.0.1:60027
+2026-03-30 12:26:21 [main] DEBUG org.example.ChatServer - Новое соединение установлено
+2026-03-30 12:26:21 [AWT-EventQueue-0] DEBUG org.example.TCPConnection - Создано TCP-соединение: /127.0.0.1:8189
+2026-03-30 12:26:21 [Thread-1] INFO  org.example.ChatServer - Подключился клиент: TCPConnection: /127.0.0.1: 60027
+2026-03-30 12:26:21 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: Client connected: TCPConnection: /127.0.0.1: 60027
+2026-03-30 12:26:21 [AWT-EventQueue-0] INFO  org.example.ClientWindow - Подключение к серверу 127.0.0.1:8189
+2026-03-30 12:26:21 [Thread-0] INFO  org.example.ClientWindow - Соединение с сервером готово
+2026-03-30 12:26:21 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: Client connected: TCPConnection: /127.0.0.1: 60027
+2026-03-30 12:26:39 [AWT-EventQueue-0] DEBUG org.example.ClientWindow - Отправка сообщения от Гос: аа
+2026-03-30 12:26:39 [Thread-0] DEBUG org.example.ChatServer - Получено сообщение от TCPConnection: /127.0.0.1: 60023: Гос: аа
+2026-03-30 12:26:39 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: Гос: аа
+2026-03-30 12:26:39 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: Гос: аа
+2026-03-30 12:26:43 [AWT-EventQueue-0] DEBUG org.example.ClientWindow - Отправка сообщения от АХА: привет
+2026-03-30 12:26:43 [Thread-1] DEBUG org.example.ChatServer - Получено сообщение от TCPConnection: /127.0.0.1: 60027: АХА: привет
+2026-03-30 12:26:43 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: АХА: привет
+2026-03-30 12:26:43 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: АХА: привет
+2026-03-30 12:26:47 [AWT-EventQueue-0] DEBUG org.example.ClientWindow - Автодополнение тега: <b> -> </b>
+2026-03-30 12:26:51 [AWT-EventQueue-0] DEBUG org.example.ClientWindow - Отправка сообщения от АХА: <b>привет</b>
+2026-03-30 12:26:51 [Thread-1] DEBUG org.example.ChatServer - Получено сообщение от TCPConnection: /127.0.0.1: 60027: АХА: <b>привет</b>
+2026-03-30 12:26:51 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: АХА: <b>привет</b>
+2026-03-30 12:26:51 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: АХА: <b>привет</b>
+2026-03-30 12:26:54 [Thread-0] DEBUG org.example.TCPConnection - Поток чтения завершен: Connection reset
+2026-03-30 12:26:54 [Thread-0] ERROR org.example.ChatServer - Исключение в TCPConnection TCPConnection: /127.0.0.1: 60023: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:318)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.implRead(Socket.java:1116)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1103)
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350)
+	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393)
+	at java.base/sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217)
+	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171)
+	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:190)
+	at java.base/java.io.BufferedReader.fill(BufferedReader.java:160)
+	at java.base/java.io.BufferedReader.implReadLine(BufferedReader.java:370)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:347)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:436)
+	at org.example.TCPConnection$1.run(TCPConnection.java:37)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-03-30 12:26:54 [Thread-0] INFO  org.example.ChatServer - Клиент отключился: TCPConnection: /127.0.0.1: 60023
+2026-03-30 12:26:54 [Thread-0] DEBUG org.example.ClientWindow - Получено сообщение: Client disconnected: TCPConnection: /127.0.0.1: 60023
+2026-03-30 12:26:57 [Thread-1] DEBUG org.example.TCPConnection - Поток чтения завершен: Connection reset
+2026-03-30 12:26:57 [Thread-1] ERROR org.example.ChatServer - Исключение в TCPConnection TCPConnection: /127.0.0.1: 60027: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:318)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.implRead(Socket.java:1116)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1103)
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350)
+	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393)
+	at java.base/sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217)
+	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171)
+	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:190)
+	at java.base/java.io.BufferedReader.fill(BufferedReader.java:160)
+	at java.base/java.io.BufferedReader.implReadLine(BufferedReader.java:370)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:347)
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:436)
+	at org.example.TCPConnection$1.run(TCPConnection.java:37)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-03-30 12:26:57 [Thread-1] INFO  org.example.ChatServer - Клиент отключился: TCPConnection: /127.0.0.1: 60027
